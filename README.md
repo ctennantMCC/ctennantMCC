@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on Dredging Production Analysis Tools
+- 🌱 I’m currently learning GitHub, Copilot, ML Techniques, and advanced dredging topics
+  
+
+
 <!--
 **ctennantMCC/ctennantMCC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
